@@ -1,0 +1,257 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  --main: #75bf7a;
+}
+
+body {
+  background-color: #f9f9f9;
+}
+
+.header {
+  height: 140px;
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.links button {
+  background: var(--main);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.main-hero-section {
+  height: 85vh;
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  background: white;
+}
+
+.section-one {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.section-one h2 {
+  font-size: 58px;
+  font-weight: 800;
+}
+
+.section-one p {
+  font-size: 22px;
+  color: #f9f9f9;
+}
+
+.section-two {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.section-two img {
+  width: 520px;
+}
+
+.my-button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.button-container {
+  display: flex;
+  gap: 20px;
+}
+
+.apply-section {
+  margin: 60px 80px;
+  background: var(--main);
+  border-radius: 10px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.apply-section p {
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.apply-section input {
+  width: 480px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+}
+
+.tere-heading {
+  text-align: center;
+  font-size: 46px;
+  margin-top: 80px;
+}
+
+.tere-heading span {
+  color: var(--main);
+}
+
+.para-two {
+  width: 50%;
+  margin: 20px auto;
+  text-align: center;
+  font-size: 22px;
+  color: #f9f9f9;
+}
+
+.mobile-section {
+  display: flex;
+  height: 90vh;
+  background: white;
+}
+
+.mobile-section-one,
+.mobile-section-three {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.option {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.mobile-section-two {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  width: 360px;
+  height: 360px;
+  background: var(--main);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle img {
+  width: 260px;
+}
+
+/* === New: Make ride images same size === */
+.ride-img {
+  width: 120px; /* match two-image.png width */
+  height: auto;
+}
+
+.all-benefits {
+  margin: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.benefit {
+  width: 72%;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.benefit-two {
+  align-self: flex-end;
+}
+
+.benefit-text {
+  width: 50%;
+}
+
+.benefit-title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.benefit span {
+  font-size: 80px;
+  color: var(--main);
+}
+
+.benefit p {
+  color: #f9f9f9;
+  font-size: 20px;
+}
+
+.footer {
+  height: 300px;
+  background: white;
+  display: flex;
+}
+
+.footer > div {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #9e9da2;
+}
+
+.footer-btn {
+  gap: 20px;
+}
